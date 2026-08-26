@@ -1,0 +1,19 @@
+{
+  "name": "kira-shinigami-v1",
+  "version": "1.0.0",
+  "description": "Bot WhatsApp Kira Shinigami v1 connecté via Telegram (pairing code)",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "whatsapp-web.js": "^1.26.0",
+    "puppeteer": "^22.15.0",
+    "telegraf": "^4.16.3",
+    "dotenv": "^16.4.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
